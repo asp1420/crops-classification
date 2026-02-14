@@ -1,0 +1,4 @@
+raster1_name: /home/../prediction.tif
+raster2_name: /home/../agriculture.tif
+output: /home/../preds
+output_filename: post_pred.tif

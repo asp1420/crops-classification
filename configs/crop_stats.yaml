@@ -1,0 +1,6 @@
+path: /path/to/sentinel1/rasters
+files: [s1_2020_04.tif,s1_2020_05.tif,s1_2020_06.tif,s1_2020_07.tif,s1_2020_08.tif,s1_2020_09.tif,s1_2020_10.tif,s1_2020_11.tif,s1_2020_12.tif,s1_2021_01.tif,s1_2021_02.tif,s1_2021_03.tif]
+dates: [2020-04,2020-05,2020-06,2020-07,2020-08,2020-09,2020-10,2020-11,2020-12,2021-01,2021-02,2021-03]
+columns: [vv_mean,vh_mean]
+polygons: /path/to/parcels.gpkg
+output: /path/to/output/stats/s1

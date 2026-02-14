@@ -1,0 +1,6 @@
+filenames1: /path/to/sentinel1/norm.csv
+filenames2: /path/to/sentinel2/norm.csv
+allowedcrops: [Avocado,Agave,Corn grain,Citrus fruits,Banana,Sugarcane,Mango]
+# combinations: []
+output: /path/to/output/model_stats
+onyly_val: false

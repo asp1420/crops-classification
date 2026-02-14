@@ -1,0 +1,10 @@
+api_key: YOUR_PLANET_API_KEY
+bbox: [-12315464, 3079319, -12144587, 3210879]
+product_type: visual     # or 'view'
+product_date: 2021-04
+dir_out: /path/to/output/mosaics
+  # Example bbox coordinates:
+  # -12230385.781128,
+  # 18.845993,
+  # -12230381.430542,
+  # 22.828846

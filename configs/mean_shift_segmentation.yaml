@@ -1,0 +1,4 @@
+rastername: /home/../raster.tif
+output: /home/../vectors
+outputfilename: mean_shift.gpkg
+

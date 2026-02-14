@@ -1,0 +1,3 @@
+filename: /path/to/output/model_stats/fortrain_stats.csv
+output: /path/to/output/datasets
+balance: false

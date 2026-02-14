@@ -1,0 +1,3 @@
+path: /rasters/path
+order: [raster1.tif,...]
+output: /output/path

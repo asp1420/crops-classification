@@ -1,0 +1,30 @@
+trainer:
+  accelerator: gpu
+  devices: 1
+  max_epochs: 50
+  callbacks:
+    - class_path: lightning.pytorch.callbacks.ModelCheckpoint
+      init_args:
+        filename: crops
+        monitor: val_acc_epoch
+        save_weights_only: True
+        mode: max
+        verbose: True
+  logger:
+    - class_path: lightning.pytorch.loggers.TensorBoardLogger
+      init_args:
+        save_dir: /path/to/output/logs
+model:
+  mtype: TSSEQUENCEPLUS
+  seq_len: 12
+  channels: 6
+  num_classes: 8  # 7 target crops + 1 Others class
+  learning_rate: 0.001
+  path: /path/to/output/datasets
+  batch_size: 512
+  num_workers: 4
+  channel_list: [vv_mean,vh_mean,b4_mean,b6_mean,b7_mean,b12_mean]
+
+# INCEPTIONTIME
+# TST
+# TSSEQUENCEPLUS

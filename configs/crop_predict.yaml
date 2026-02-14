@@ -1,0 +1,7 @@
+ckptname: /path/to/output/crops.ckpt
+datafilename: /path/to/output/model_stats/forinference_stats.csv
+channels: [vv_mean,vh_mean,b4_mean,b6_mean,b7_mean,b12_mean]
+croplabelsfilename: /path/to/output/model_stats/labelencoder.pkl
+batch_size: 64
+num_workers: 4
+output: /path/to/output/predictions

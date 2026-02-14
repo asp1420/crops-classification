@@ -1,0 +1,29 @@
+trainer:
+  accelerator: cpu
+  devices: 1
+  max_epochs: 5
+  callbacks:
+    - class_path: lightning.pytorch.callbacks.ModelCheckpoint
+      init_args:
+        filename: parcels
+        monitor: val_jaccard_epoch
+        save_weights_only: True
+        mode: max
+        verbose: True
+  logger:
+    - class_path: lightning.pytorch.loggers.TensorBoardLogger
+      init_args:
+        save_dir: /home/../ckpts
+
+model:
+  num_classes: 1
+  learning_rate: 0.0001
+  mtype: MIT_B0
+
+data:
+  data_path: /home/../crops
+  batch_size: 2
+  workers: 21
+  input_size: 256
+
+# ckpt_path: 

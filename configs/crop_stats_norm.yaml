@@ -1,0 +1,3 @@
+filename: /path/to/stats/concat.csv
+#normfilename: /path/to/normalization/norm.pkl
+output: /path/to/output/normalized

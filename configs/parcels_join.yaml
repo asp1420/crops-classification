@@ -1,0 +1,4 @@
+filename_parcel: /home/../unlabeled.gpkg
+filename_points: /home/../points.gpkg
+output: /home/../vectors
+output_filename: labeled.gpkg

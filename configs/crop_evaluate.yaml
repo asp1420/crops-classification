@@ -1,0 +1,5 @@
+ckptname: /path/to/output/crops.ckpt
+datafilename: /path/to/test.csv
+channels: [vv_mean,vh_mean,b4_mean,b6_mean,b7_mean,b12_mean]
+num_workers: 4
+batch_size: 512

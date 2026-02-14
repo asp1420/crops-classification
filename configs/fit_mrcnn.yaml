@@ -1,0 +1,26 @@
+trainer:
+  accelerator: cuda
+  devices: 1
+  max_epochs: 50
+  callbacks:
+    - class_path: lightning.pytorch.callbacks.ModelCheckpoint
+      init_args:
+        filename: parcels
+        monitor: val_prec_iou
+        save_weights_only: True
+        mode: max
+        verbose: True
+  logger:
+    - class_path: lightning.pytorch.loggers.TensorBoardLogger
+      init_args:
+        save_dir: /home/../ckpts
+
+model:
+  num_classes: 2
+  num_channels: 5
+  learning_rate: 0.0001
+  data_path: /home/../crops
+  batch_size: 2
+  workers: 21
+
+# ckpt_path: 

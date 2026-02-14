@@ -1,0 +1,9 @@
+tiles_path: /path/to/parcels/images
+labels_path: /path/to/parcels/masks
+output_path: /path/to/output/chunks
+height: 256
+width: 256
+num_channels: 3
+max_limit: 1
+full_crop: False
+train_ratio: 0.80

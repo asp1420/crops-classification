@@ -1,0 +1,6 @@
+tiles_path: /path/to/parcels/test
+image_height: 256
+image_width: 256
+model_name: /path/to/models/segformer/b5.ckpt
+model_type: SEGFORMER
+output_path: /path/to/output/predictions
